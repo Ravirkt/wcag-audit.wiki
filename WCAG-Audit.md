@@ -28,12 +28,12 @@ Een aantal scenario's kunnen dit probleem veroorzaken. het kunnen de volgende pu
 `<div role="dialog" id="albmissing" aria-labelledby="nonexistent"></div>`
 
 
-**Probleem 2:** 
+**Probleem 2:**<br>
 Links do not have a discernible name
 
 Deze melding betekent dat er href links zijn die geen goed beschrijvende naam hebben. Dit zorgt ervoor dat mensen met een screenreader niet zullen begrijpen waar de link naartoe lijdt of begrijpen waarom je wordt doorverwezen.
 
-**Oplossing:**
+**Oplossing:**<br>
 Om dit probleem te voorkomen is het belangrijk dat de href linken een duidelijke naam hebben die duidelijk maakt waarnaar je wordt toe geleid.
 
 
@@ -41,7 +41,7 @@ bijvoorbeeld: <pre><code>`<a href="Linkedin" aria-label="Ga naar het linkedin pr
 
 De naam van de href kun je doorgeven in het attribuut "aria-label".
 
-**Probleem 3:** 
+**Probleem 3:**<br> 
 Heading elements are not in a sequentially-descending order
 
 Meer uitleg:
@@ -53,7 +53,7 @@ Dit betekent dat de headings die zijn gebruikt niet in de hiërarchische volgord
 `<h3>heading3</h3>`
 `<h2>heading2</h2>`
 
-**Oplossing:**
+**Oplossing:**<br>
 De headings moeten in chronologische volgorde structuur aanbrengen op de pagina. Dit doe je door `<h1>` tot `<h6>` tags van elementen in een aflopende volgorde. moet staan.
 
 `<h1>heading1</h1>`<br>
@@ -62,6 +62,9 @@ De headings moeten in chronologische volgorde structuur aanbrengen op de pagina.
 
 **Probleem 4:**<br>
 <video> elements contain a <track> element with [kind="captions"]
+
+Meer uitleg:<br>
+[Deque University - Video Caption](https://dequeuniversity.com/rules/axe/4.1/video-caption)
 
 Dit betekend dat de video-elementen een track-element heeft voor captions. Hiermee kun je voor gebruikers met gehoorproblemen visueel duidelijk maken wat er gezegd worden en wat voor geluiden er gemaakt worden, zoals: achtergrondgeluiden, muziek en wat de mensen zeggen.
 
@@ -73,7 +76,7 @@ srclang: geeft de taal aan van de captions;
 label: een naam of beschrijving van deze optie;
 
 
-Oplossing:
+**Oplossing:**<br>
 In dit geval denk ik dat er veel oorzaken kunnen zijn voor dit probleem, waaronder:
 - De src file van de captions zijn niet goed;
 - De srclang is niet ingevuld of verkeerd ingevuld.
@@ -82,11 +85,41 @@ In dit geval denk ik dat er veel oorzaken kunnen zijn voor dit probleem, waarond
 
 de bovenstaande punten zouden moeten worden gecontroleerd.
 
+# Geslaagde tests
+De lighthouse test heeft 27 goedgekeurde audits.
 
+1. [aria-*] attributes match their roles
+Dit geeft aan dat de aria-attributen die je hebt gebruikt op een element correct overeenkomen met de rol die je aan dat element hebt toegekend. Dit maakt het duidelijk voor screenreaders.
 
+2. [aria-hidden="true"] is not present on the document <body>
+Dit betekend dat [aria-hidden="true"] niet is gebruikt in de body. Dit is goed omdat het anders toegankelijkheid van bijvoorbeeld screenreaders zou kunnen beperken.
 
+3. [role]s have all required [aria-*] attributes
+Dit betekend dat alle elemente met een role attribuut ook een aria attribuut hebben die juist is ingesteld.
 
+4. [aria-*] attributes have valid values
+Dit geeft aan dat alle aria attributen juist ingesteld zijn.
 
+5. [aria-*] attributes are valid and not misspelled
+Dit betekend dat alle aria attributen juist zijn ingesteld en juist zijn geschreven.
+
+6. Buttons have an accessible name
+Alle knoppen hebben een duidelijk beschrijvende naam.
+
+7. Image elements have [alt] attributes
+Dit betekend dat alle images de alt attribuut hebben. Als de image op een of andere manier niet weergegeven kan worden. zal de beschrijving in de alt attribuut zichtbaar worden. Dit wordt ook gebruikt voor screenreaders.
+
+8. [user-scalable="no"] is not used in the <meta name="viewport"> element and the [maximum-scale] attribute is not less than 5.
+
+Dit betekend dat [user-scalable="no"] niet is gebruikt. Dit zorgt ervoor dat de gebruiker kan in en uitzoomen. Dus heel handig voor mensen met een visuele beperking. [maximum-scale] is not less than 5 betel
+
+9. button, link, and menuitem elements have accessible names
+Dit betekend dat de namen van de buttons, links en menu items goed zijn benaamd, waardoor de toegankelijkheid voor externe hulpbronnen, bijvoorbeeld een screenreader.
+
+10. ARIA attributes are used as specified for the element's role
+Dit betekend dat de aria atributten overeenkomen met de rol van de elementen.
+
+11. 
 
 
 
