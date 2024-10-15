@@ -17,6 +17,7 @@ Deze melding betekent dat de dialog of alertdialog geen toegankelijke naam hebbe
 **Oplossing:**
 Een aantal scenario's kunnen dit probleem veroorzaken. het kunnen de volgende punten zijn:
 
+<pre><code>
 // een lege id
 <div role="dialog" id="empty"></div>
 
@@ -25,6 +26,7 @@ Een aantal scenario's kunnen dit probleem veroorzaken. het kunnen de volgende pu
 
 // De ingevulde waarde bij aria-labelledby bestaat niet
 <div role="dialog" id="albmissing" aria-labelledby="nonexistent"></div>
+</pre></code>
 
 **Probleem 2:** 
 Links do not have a discernible name
@@ -34,7 +36,8 @@ Deze melding betekent dat er href links zijn die geen goed beschrijvende naam he
 **Oplossing:**
 Om dit probleem te voorkomen is het belangrijk dat de href linken een duidelijke naam hebben die duidelijk maakt waarnaar je wordt toe geleid.
 
-bijvoorbeeld: <a href="Linkedin" aria-label="Ga naar het linkedin profiel van jane doe.">Link</a>
+
+bijvoorbeeld: <pre><code><a href="Linkedin" aria-label="Ga naar het linkedin profiel van jane doe.">Link</a></pre></code>
 
 De naam van de href kun je doorgeven in het attribuut "aria-label".
 
