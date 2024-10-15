@@ -17,7 +17,7 @@ Deze melding betekent dat de dialog of alertdialog geen toegankelijke naam hebbe
 **Oplossing:**
 Een aantal scenario's kunnen dit probleem veroorzaken. het kunnen de volgende punten zijn:
 
-<pre><code>
+<pre><code>`
 // een lege id
 <div role="dialog" id="empty"></div>
 
@@ -25,7 +25,7 @@ Een aantal scenario's kunnen dit probleem veroorzaken. het kunnen de volgende pu
 <div role="alertdialog" id="alempty" aria-label=""></div>
 
 // De ingevulde waarde bij aria-labelledby bestaat niet
-<div role="dialog" id="albmissing" aria-labelledby="nonexistent"></div>
+<div role="dialog" id="albmissing" aria-labelledby="nonexistent"></div>`
 </pre></code>
 
 **Probleem 2:** 
@@ -45,6 +45,9 @@ De naam van de href kun je doorgeven in het attribuut "aria-label".
 Heading elements are not in a sequentially-descending order
 
 Dit betekent dat de headings die zijn gebruikt niet in de hiërarchische volgorde is gebruikt. Dit kan bij gebruikers die screen readers gebruiken onduidelijkheid veroorzaken op de hiërarchie.
+
+`<h1></h1>
+<h1></h1>
 
 
 
