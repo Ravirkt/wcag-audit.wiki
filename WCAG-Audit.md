@@ -17,16 +17,16 @@ Deze melding betekent dat de dialog of alertdialog geen toegankelijke naam hebbe
 **Oplossing:**
 Een aantal scenario's kunnen dit probleem veroorzaken. het kunnen de volgende punten zijn:
 
-<pre><code>`
+
 // een lege id
-<div role="dialog" id="empty"></div>
+`<div role="dialog" id="empty"></div>`
 
 // aria-label is niet ingevuld
-<div role="alertdialog" id="alempty" aria-label=""></div>
+`<div role="alertdialog" id="alempty" aria-label=""></div>`
 
 // De ingevulde waarde bij aria-labelledby bestaat niet
-<div role="dialog" id="albmissing" aria-labelledby="nonexistent"></div>`
-</pre></code>
+`<div role="dialog" id="albmissing" aria-labelledby="nonexistent"></div>`
+
 
 **Probleem 2:** 
 Links do not have a discernible name
@@ -47,9 +47,9 @@ Heading elements are not in a sequentially-descending order
 
 Dit betekent dat de headings die zijn gebruikt niet in de hiërarchische volgorde is gebruikt. Dit kan bij gebruikers die screen readers gebruiken onduidelijkheid veroorzaken op de hiërarchie.
 
-`<h1>heading1</h1>
-<h3>heading3</h3>
-<h2>heading2</h2>`
+`<h1>heading1</h1>`
+`<h3>heading3</h3>`
+`<h2>heading2</h2>`
 
 **Oplossing:**
 De headings moeten in chronologische volgorde structuur aanbrengen op de pagina. Dit doe je door `<h1>` tot `<h6>` tags van elementen in een aflopende volgorde. moet staan.
