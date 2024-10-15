@@ -37,9 +37,14 @@ Deze melding betekent dat er href links zijn die geen goed beschrijvende naam he
 Om dit probleem te voorkomen is het belangrijk dat de href linken een duidelijke naam hebben die duidelijk maakt waarnaar je wordt toe geleid.
 
 
-bijvoorbeeld: <pre><code><a href="Linkedin" aria-label="Ga naar het linkedin profiel van jane doe.">Link</a></pre></code>
+bijvoorbeeld: <pre><code>`<a href="Linkedin" aria-label="Ga naar het linkedin profiel van jane doe.">Link</a>`</pre></code>
 
 De naam van de href kun je doorgeven in het attribuut "aria-label".
+
+**Probleem 3:** 
+Heading elements are not in a sequentially-descending order
+
+Dit betekent dat de headings die zijn gebruikt niet in de hiërarchische volgorde is gebruikt. Dit kan bij gebruikers die screen readers gebruiken onduidelijkheid veroorzaken op de hiërarchie.
 
 
 
