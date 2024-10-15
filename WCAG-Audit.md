@@ -43,11 +43,20 @@ De naam van de href kun je doorgeven in het attribuut "aria-label".
 
 **Probleem 3:** 
 Heading elements are not in a sequentially-descending order
+[Deque University - Heading Order](https://dequeuniversity.com/rules/axe/4.8/heading-order)
 
 Dit betekent dat de headings die zijn gebruikt niet in de hiërarchische volgorde is gebruikt. Dit kan bij gebruikers die screen readers gebruiken onduidelijkheid veroorzaken op de hiërarchie.
 
-`<h1></h1>
-<h1></h1>
+`<h1>heading1</h1>
+<h3>heading3</h3>
+<h2>heading2</h2>`
+
+**Oplossing:**
+De headings moeten in chronologische volgorde structuur aanbrengen op de pagina. Dit doe je door `<h1>` tot `<h6>` tags van elementen in een aflopende volgorde. moet staan.
+
+`<h1>heading1</h1>
+<h2>heading3</h2>
+<h3>heading2</h3>`
 
 
 
