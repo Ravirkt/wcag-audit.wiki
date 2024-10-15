@@ -86,7 +86,7 @@ In dit geval denk ik dat er veel oorzaken kunnen zijn voor dit probleem, waarond
 de bovenstaande punten zouden moeten worden gecontroleerd.
 
 # Geslaagde tests
-De lighthouse test heeft 27 goedgekeurde audits.
+Dit is een overzicht van alle geslaagde tests.
 
 1. [aria-*] attributes match their roles
 Dit geeft aan dat de aria-attributen die je hebt gebruikt op een element correct overeenkomen met de rol die je aan dat element hebt toegekend. Dit maakt het duidelijk voor screenreaders.
@@ -119,7 +119,44 @@ Dit betekend dat de namen van de buttons, links en menu items goed zijn benaamd,
 10. ARIA attributes are used as specified for the element's role
 Dit betekend dat de aria atributten overeenkomen met de rol van de elementen.
 
-11. 
+11. [aria-hidden="true"] elements do not contain focusable descendents
+Dit geeft aan dat [aria-hidden="true"] niet is gebruikt op elementen waarop je focus kan zetten bijvoorbeeld buttons en href linken. Dit maakt mogelijk dat bijvoorbeeld screenreaders toegelijk zijn voor deze elementen.
+
+12. Background and foreground colors have a sufficient contrast ratio
+Dit betekend dat de kleuren contrast van de background en elemente een duidelijke contrast hebben. Dit is toegankelijk voor gebruikers met een visuelle beperking.
+
+13. Document has a <title> element
+Dit betekend dat de pagina's een titel hebben. Zo kunnen bijvoorbeeld zoekmachines de pagina beter vinden. Ook voor gebruikers met een screenreaders kunnen weten op welke pagina ze zich bevinden.
+
+14. <frame> or <iframe> elements have a title
+Dit betekend dat de iframe elementen een titel hebben. Dit maakt voor gebruikers met een screenreader duidelijk wat het element is.
+
+15. <html> element has a [lang] attribute
+Dit geeft aan dat de html pagina een lang attribuut heeft. Dit geeft de taal op de pagina weer. Dit is ook weer goed voor screenreaders.
+
+16. <html> element has a valid value for its [lang] attribute
+Dit betekend dat de taal die gebruikt is in de lang attribuut overeenkomt met de taal op de pagina en de benamingen etc.. van bijvoorbeeld namen.
+
+17. Form elements have associated labels
+Dit betekend dat de invulvelden de juiste labels hebben voor elk invulveld. Dit zorgt ervoor dat screenreaders weten welke label hoort bij elke invulveld. Zo weet de gebruiker welke waarde er ingevuld moet worden in het veld.
+
+18. Links are distinguishable without relying on color.
+Dit betekend dat linkjes te onderscheiden zijn van bijvoorbeeld tekst. Niet alleen door kleur maar kan bijvoorbeeld ook visueel door hover effecten of onderstrepen.
+
+19. Lists contain only <li> elements and script supporting elements (<script> and <template>).
+Dit betekend dat een list alleen li bevat en geen andere elemente. Het mag wel script elementen hebben.
+
+20. List items (<li>) are contained within <ul>, <ol> or <menu> parent elements
+Dit betekend dat list item nested zitten in een ul, ol of menu.
+
+21. No element has a [tabindex] value greater than 0
+Dit betekend dat de je elementen kunt selecteren met de tab-toets. De waarde nul in geval betekend dat selecteren met tab gaat via boven naar beneden.
+
+22. Touch targets have sufficient size and spacing.
+Dit betekend dat interactieve elementen groot genoeg zijn voor bijvoorbeeld touchscreen devices. Dat je er gemakkelijk op kunt drukken met je vinger.
+
+23. Image elements do not have [alt] attributes that are redundant text.
+Dit betekend dat de beschrijving in de alt redundant is. Het geen herhaalde tekst maar is uniek aan de afbeelding.
 
 
 
