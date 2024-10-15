@@ -49,22 +49,38 @@ Meer uitleg:
 
 Dit betekent dat de headings die zijn gebruikt niet in de hiërarchische volgorde is gebruikt. Dit kan bij gebruikers die screen readers gebruiken onduidelijkheid veroorzaken op de hiërarchie.
 
-`<h1>heading1</h1>`
+`<h1>heading1</h1>`<br>
 `<h3>heading3</h3>`
 `<h2>heading2</h2>`
 
 **Oplossing:**
 De headings moeten in chronologische volgorde structuur aanbrengen op de pagina. Dit doe je door `<h1>` tot `<h6>` tags van elementen in een aflopende volgorde. moet staan.
 
-`<h1>heading1</h1>
-<h2>heading3</h2>
-<h3>heading2</h3>`
+`<h1>heading1</h1>`<br>
+`<h2>heading3</h2>`
+`<h3>heading2</h3>`
+
+**Probleem 4:**<br>
+<video> elements contain a <track> element with [kind="captions"]
+
+Dit betekend dat de video-elementen een track-element heeft voor captions. Hiermee kun je voor gebruikers met gehoorproblemen visueel duidelijk maken wat er gezegd worden en wat voor geluiden er gemaakt worden, zoals: achtergrondgeluiden, muziek en wat de mensen zeggen.
+
+Als je captions wilt toevoegen aan je video moet je de `<track>` element gebruiken met de volgende attributen;
+
+Kind: geeft het soort output aan;
+src: geeft de bron van het bestand met de caption aan;
+srclang: geeft de taal aan van de captions;
+label: een naam of beschrijving van deze optie;
 
 
+Oplossing:
+In dit geval denk ik dat er veel oorzaken kunnen zijn voor dit probleem, waaronder:
+- De src file van de captions zijn niet goed;
+- De srclang is niet ingevuld of verkeerd ingevuld.
+- De video heeft geen `<track>` tag.
+- De kind is verkeerd of niet ingevuld.
 
- 
-
-
+de bovenstaande punten zouden moeten worden gecontroleerd.
 
 
 
