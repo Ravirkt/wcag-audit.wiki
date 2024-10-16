@@ -9,7 +9,7 @@ Score: ![Screenshot 2024-10-15 at 16 16 11](https://github.com/user-attachments/
 
 # Testrapport
 
-**probleem 1: ** <br>
+**probleem 1:** <br>
 ARIA (Elements with role="dialog" or role="alertdialog" do not have accessible names)
 
 Deze melding betekent dat de dialog of alertdialog geen toegankelijke naam hebben. Dit probleem kan ervoor zorgen dat screenreaders het element niet goed kunnen identificeren of beschrijven aan gebruikers die een visuele beperking hebben.
