@@ -159,6 +159,6 @@ Dit betekend dat interactieve elementen groot genoeg zijn voor bijvoorbeeld touc
 Dit betekend dat de beschrijving in de alt redundant is. Het geen herhaalde tekst maar is uniek aan de afbeelding.
 
 
-
+# Handmatige tests
 
 
